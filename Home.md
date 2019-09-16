@@ -1,1 +1,2 @@
-Welcome to the PuzzleGame15 wiki!
+# Добро пожаловать на Wiki проекта `PuzzleGame15`!
+Основная информация по проекту указана в [Техническом задании](https://github.com/ranor2000/PuzzleGame15/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5)
